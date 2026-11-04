@@ -1,7 +1,7 @@
 # Scratch-Bits-Pieces
 original referencework for my educational writing.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23911849.svg)](https://doi.org/10.5281/zenodo.23911849)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23911848.svg)](https://doi.org/10.5281/zenodo.23911848)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Scope & Intent: A Living Container
